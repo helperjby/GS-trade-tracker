@@ -36,6 +36,9 @@ run_dev.bat --selftest                    # 자가진단(권한·Npcap·거상·
 build.bat                                 # 출처 선언 검사 → 테스트 → PyInstaller → dist\YukTracker.exe
 python tools\dump_item_names.py --check   # 클라이언트의 아이템 id→이름 표 추출 확인
 python tools\market_probe.py --root DIR   # 수집한 창을 재생해 육의전 페이지 판독(읽기 전용)
+python tools\export_prices.py --hub URL --items drop_table.json --out prices.json
+                                          # 살아 있는 매물의 최저 단가 → 사냥터 수익예측기 '가격 가져오기' JSON
+                                          # (관리 직접 접속 주소 + %YUKTRACKER_HUB_SECRET%, 공개 주소는 403)
 ```
 
 배포용 exe 는 허브 주소를 빌드 때 받는다(공개 레포 소스에 주소를 두지 않는다):
